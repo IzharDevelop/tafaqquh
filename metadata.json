@@ -1,0 +1,5 @@
+{
+  "name": "Tafaqquh Fiddin Website",
+  "description": "A modern, dynamic, and responsive website for the Tafaqquh Fiddin religious study institution, built with React and Tailwind CSS. It features a public-facing site with information about the institution and a simulated admin panel for content management.",
+  "requestFramePermissions": []
+}
